@@ -1,4 +1,7 @@
-# Neri Filho
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-github-escuro.png">
+  <img src="assets/banner-github-claro.png" alt="Neri Filho: backend e IA em produção" width="100%">
+</picture>
 
 Construo ferramentas para agentes de IA e sistemas que rodam em produção: emissão de nota fiscal, gestão de gado de corte, cronometragem de corrida. Cuido do backend, da IA e do deploy, em Python, Go e TypeScript.
 
@@ -6,7 +9,7 @@ Construo ferramentas para agentes de IA e sistemas que rodam em produção: emis
 
 ## Ferramentas para IA e agentes
 
-- **[Jangada AI](https://jangada.dev.br)**: biblioteca Python com 9 providers de LLM na mesma interface, fallback e custo por chamada. Em volta dela há [hospedagem de MCP](https://app.mcp.jangada.dev.br) e [observabilidade](https://app.jangada.dev.br).
+- **[Jangada AI](https://jangada.dev.br)**: biblioteca Python [open source](https://github.com/nerigleston/jangada) com 9 providers de LLM na mesma interface, fallback e custo por chamada. Em volta dela há [hospedagem de MCP](https://app.mcp.jangada.dev.br) e [observabilidade](https://app.jangada.dev.br).
 - **[Bando](https://github.com/nerigleston/bando)**: app nativo para macOS que roda Claude Code, Codex e outros agentes em paralelo, cada um no seu worktree. Uso todo dia.
 - **[figma-ponte](https://github.com/nerigleston/figma-ponte)**: controla o Figma pelo terminal ou por um agente, via plugin e MCP próprios.
 - **[BaseHub](https://github.com/nerigleston/supabase-hub)**: várias contas do Supabase num painel só, com acesso por MCP.
