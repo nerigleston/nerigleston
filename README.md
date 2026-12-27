@@ -3,7 +3,7 @@
   <img src="assets/banner-github-claro.png" alt="Neri Filho: backend e IA em produção" width="100%">
 </picture>
 
-Construo ferramentas para agentes de IA e sistemas que rodam em produção: emissão de nota fiscal, gestão de gado de corte, cronometragem de corrida. Cuido do backend, da IA e do deploy, em Python, Go e TypeScript.
+Sou o Neri Filho (Nerigleston da Silva Costa Filho), desenvolvedor de backend e IA em João Pessoa, na Paraíba. Construo ferramentas para agentes de IA e sistemas que rodam em produção: emissão de nota fiscal, gestão de gado de corte, cronometragem de corrida. Cuido do backend, da IA e do deploy, em Python, Go e TypeScript.
 
 [Site](https://nerifilho.com.br) · [Blog](https://nerifilho.com.br/blog) · [LinkedIn](https://www.linkedin.com/in/nerigleston/)
 
