@@ -13,7 +13,7 @@ Sou o Neri Filho (Nerigleston da Silva Costa Filho), desenvolvedor de backend e 
 - **[Bando](https://github.com/nerigleston/bando)**: app nativo para macOS que roda Claude Code, Codex e outros agentes em paralelo, cada um no seu worktree. Uso todo dia.
 - **[figma-ponte](https://github.com/nerigleston/figma-ponte)**: controla o Figma pelo terminal ou por um agente, via plugin e MCP próprios.
 - **[BaseHub](https://github.com/nerigleston/supabase-hub)**: várias contas do Supabase num painel só, com acesso por MCP.
-- **[Conta Azul MCP](https://contaazulmcp.nerifilho.com.br)**: o ERP dentro do Claude e do ChatGPT, com aprovação a cada escrita.
+- **[Conta Azul MCP](https://contaazulmcp.nerifilho.com.br)**: o ERP dentro do Claude e do ChatGPT, com aprovação a cada escrita. Contei no TabNews [o que a API me ensinou](https://www.tabnews.com.br/nerigleston/liguei-a-conta-azul-ao-claude-e-ao-chatgpt-com-mcp-o-que-a-api-me-ensinou).
 - **Skills do Claude Code**: [limpeza-disco-mac](https://github.com/nerigleston/limpeza-disco-mac) e [organizar-pasta](https://github.com/nerigleston/organizar-pasta).
 
 ## Produtos no ar
